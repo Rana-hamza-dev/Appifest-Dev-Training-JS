@@ -1,0 +1,104 @@
+/* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #222;
+    padding: 30px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #666;
+}
+
+/* Search section */
+.search-section {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+#search-input,
+#region-filter {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+#search-input {
+    width: 350px;
+}
+
+#region-filter {
+    cursor: pointer;
+    background-color: white;
+}
+
+/* Status message */
+#status {
+    text-align: center;
+    margin: 20px 0;
+    color: #666;
+}
+
+/* Country cards container */
+#countries-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .search-section {
+        flex-direction: column;
+    }
+
+    #search-input {
+        width: 100%;
+    }
+}
+.country-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s;
+}
+
+.country-card:hover {
+    transform: translateY(-4px);
+}
+#country-details {
+    max-width: 1200px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    line-height: 1.8;
+}
